@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APEX LABS Control Panel</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<h1>APEX LABS</h1>
+<p id="aviso" role="status"></p>
+<form id="login"><input name="senha" type="password" placeholder="Senha" required><button>Entrar</button></form>
+<main id="painel" hidden>
+  <section><h2>Ferramentas</h2>
+    <form data-tabela="ferramentas"><input name="nome" placeholder="Nome" required><button>Adicionar</button></form>
+    <ul id="ferramentas"></ul></section>
+  <section><h2>Usuários</h2>
+    <form data-tabela="usuarios"><input name="nome" placeholder="Nome" required><input name="email" type="email" placeholder="E-mail" required><button>Adicionar</button></form>
+    <ul id="usuarios"></ul></section>
+  <section><h2>Licenças</h2>
+    <form data-tabela="licencas"><select name="usuario_id" required></select><select name="ferramenta_id" required></select><button>Gerar</button></form>
+    <ul id="licencas"></ul></section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

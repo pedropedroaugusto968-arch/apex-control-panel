@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; max-width: 760px; margin: auto; padding: 16px; background: #0f1115; color: #e8e8e8; }
+section { background: #1a1d24; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+input, select, button { font: inherit; padding: 8px; margin: 0 8px 8px 0; border-radius: 6px; border: 1px solid #444; }
+button { background: #2563eb; color: white; border: 0; cursor: pointer; }
+li { margin-bottom: 8px; overflow-wrap: anywhere; }
+#aviso { color: #f87171; }
